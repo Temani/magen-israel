@@ -1,0 +1,46 @@
+{
+  "name": "DifficultyLevel",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "שם דרגת הקושי"
+    },
+    "level": {
+      "type": "number",
+      "description": "מספר הדרגה"
+    },
+    "missile_frequency": {
+      "type": "number",
+      "description": "תדירות שיגור טילים"
+    },
+    "missile_speed": {
+      "type": "number",
+      "description": "מהירות טילים"
+    },
+    "starting_budget": {
+      "type": "number",
+      "description": "תקציב התחלתי"
+    },
+    "power_limit": {
+      "type": "number",
+      "default": 100,
+      "description": "מגבלת חשמל"
+    },
+    "threat_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "סוגי איומים"
+    },
+    "description": {
+      "type": "string",
+      "description": "תיאור הדרגה"
+    }
+  },
+  "required": [
+    "name",
+    "level"
+  ]
+}

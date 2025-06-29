@@ -1,0 +1,147 @@
+{
+  "name": "GameState",
+  "type": "object",
+  "properties": {
+    "player_name": {
+      "type": "string",
+      "description": "שם השחקן"
+    },
+    "level": {
+      "type": "number",
+      "default": 1,
+      "description": "רמת המשחק"
+    },
+    "score": {
+      "type": "number",
+      "default": 0,
+      "description": "ניקוד"
+    },
+    "budget": {
+      "type": "number",
+      "default": 10000,
+      "description": "תקציב זמין"
+    },
+    "power_consumption": {
+      "type": "number",
+      "default": 30,
+      "description": "צריכת חשמל נוכחית באחוזים"
+    },
+    "morale": {
+      "type": "number",
+      "default": 80,
+      "description": "מוראל העם באחוזים"
+    },
+    "defense_systems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "range": {
+            "type": "number"
+          },
+          "active": {
+            "type": "boolean"
+          },
+          "ammo": {
+            "type": "number"
+          }
+        }
+      },
+      "default": []
+    },
+    "cities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "population": {
+            "type": "number"
+          },
+          "protection": {
+            "type": "number"
+          },
+          "damaged": {
+            "type": "boolean"
+          }
+        }
+      },
+      "default": []
+    },
+    "missiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "target_x": {
+            "type": "number"
+          },
+          "target_y": {
+            "type": "number"
+          },
+          "speed": {
+            "type": "number"
+          },
+          "intercepted": {
+            "type": "boolean"
+          }
+        }
+      },
+      "default": []
+    },
+    "game_time": {
+      "type": "number",
+      "default": 0,
+      "description": "זמן המשחק בשניות"
+    },
+    "is_paused": {
+      "type": "boolean",
+      "default": false
+    },
+    "weather": {
+      "type": "string",
+      "enum": [
+        "sunny",
+        "cloudy",
+        "rainy",
+        "stormy"
+      ],
+      "default": "sunny"
+    }
+  },
+  "required": [
+    "player_name"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "EventLog",
+  "type": "object",
+  "properties": {
+    "game_id": {
+      "type": "string",
+      "description": "מזהה המשחק"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "missile_launch",
+        "interception",
+        "hit",
+        "system_purchase",
+        "mission_complete",
+        "alert"
+      ],
+      "description": "סוג האירוע"
+    },
+    "message": {
+      "type": "string",
+      "description": "הודעת האירוע"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "info",
+        "warning",
+        "critical",
+        "success"
+      ],
+      "default": "info"
+    },
+    "location": {
+      "type": "string",
+      "description": "מיקום האירוע"
+    }
+  },
+  "required": [
+    "game_id",
+    "event_type",
+    "message"
+  ]
+}
